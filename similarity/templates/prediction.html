@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+     <title>Result</title>
+<!--
+
+Template 2098 Health
+
+http://www.tooplate.com/view/2098-health
+
+-->
+     <meta charset="UTF-8">
+     <meta http-equiv="X-UA-Compatible" content="IE=Edge">
+     <meta name="description" content="">
+     <meta name="keywords" content="">
+     <meta name="author" content="Tooplate">
+     <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">
+
+     <link rel="stylesheet" href="static/css/bootstrap.min.css">
+     <link rel="stylesheet" href="static/css/font-awesome.min.css">
+     <link rel="stylesheet" href="static/css/animate.css">
+     <link rel="stylesheet" href="static/css/owl.carousel.css">
+     <link rel="stylesheet" href="static/css/owl.theme.default.min.css">
+
+     <!-- MAIN CSS -->
+     <link rel="stylesheet" href="static/css/tooplate-style.css">
+
+</head>
+<body id="top" data-spy="scroll" data-target=".navbar-collapse" data-offset="50">
+
+     <!-- PRE LOADER -->
+     <section class="preloader">
+          <div class="spinner">
+
+               <span class="spinner-rotate"></span>
+               
+          </div>
+     </section>
+
+
+
+     <!-- MENU -->
+     <section class="navbar navbar-default navbar-static-top" role="navigation">
+          <div class="container">
+
+               <div class="navbar-header">
+                    <button class="navbar-toggle" data-toggle="collapse" data-target=".navbar-collapse">
+                         <span class="icon icon-bar"></span>
+                         <span class="icon icon-bar"></span>
+                         <span class="icon icon-bar"></span>
+                    </button>
+
+                    <!-- lOGO TEXT HERE -->
+                    <a href="#" class="navbar-brand"><i class="fa fa-square-o"></i> Similarities </a>
+               </div>
+               
+               <!-- MENU LINKS -->
+               <div class="collapse navbar-collapse">
+                    <ul class="nav navbar-nav navbar-right">
+                        <li><a href="/home" class="smoothScroll">Prediction </a></li>
+                        
+                    </ul>
+               </div>
+
+          </div>
+     </section>
+
+
+     <!-- HOME -->
+     <section id="home" class="slider" data-stellar-background-ratio="0.5">
+          <div class="container">
+               <div class="row">
+
+                         <div class="owl-carousel owl-theme">
+                              <div class="item item-first">
+                                   <div class="caption">
+                                        <div class="col-md-offset-1 col-md-10">
+                                            <h1>Welcome to Dashboard</h1>
+                                            <h3>
+												An online system to automatically verify new title submissions by checking for similarities with existing titles
+                                            </h3>
+                                             
+                                        </div>
+                                   </div>
+                              </div>
+
+                              <div class="item item-second">
+                                   <div class="caption">
+                                        <div class="col-md-offset-1 col-md-10">
+                                          <h1>Welcome to Dashboard</h1>
+                                          <h3>
+                                            An online system to automatically verify new title submissions by checking for similarities with existing titles
+                                          </h3>
+                                             
+                                        </div>
+                                   </div>
+                              </div>
+
+                              <div class="item item-third">
+                                   <div class="caption">
+                                        <div class="col-md-offset-1 col-md-10">
+                                          <h1>Welcome to Dashboard</h1>
+                                          <h3>
+                                            An online system to automatically verify new title submissions by checking for similarities with existing titles
+                                          </h3>
+                                             
+                                        </div>
+                                   </div>
+                              </div>
+                         </div>
+
+               </div>
+          </div>
+     </section>
+
+
+     <!-- ABOUT -->
+     <section>
+          <div class="container">
+            <div class="row">
+
+            <div class="col-md-6 col-sm-6">
+
+				
+               <br><br><br><br><br><br>  
+			
+              <h5 class="sub-title">OUTCOME </h5> 
+                
+              <br><br><br>
+
+              <h3 class="sub-title">MOST SIMILAR TITLES: </h3>
+              <br>
+              {% if output %}
+              <h3 style="font-size: xx-large;color: black;"> <b style="color:red;">{{ output }}</b>  </h3>
+              {% endif %}
+              <br>
+              <h3 class="sub-title">SIMILARITY SCORE: </h3>
+              <br>
+              {% if score %}
+              <h3 style="font-size: xx-large;color: black;"> <b style="color:rgb(0, 255, 26);">{{ score }}</b>  </h3>
+              {% endif %}
+              <br>
+              
+              <h3 class="sub-title">PARTIAL RATIO: </h3>
+              <br>
+              {% if partial %}
+              <h3 style="font-size: xx-large;color: black;"> <b style="color:rgb(232, 13, 196);">{{ partial }}</b>  </h3>
+              {% endif %}
+              <br>
+              
+              <h3 class="sub-title">TOKEN SET RATIO: </h3>
+              <br>
+              {% if tokenset %}
+              <h3 style="font-size: xx-large;color: black;"> <b style="color:rgb(13, 206, 232);">{{ tokenset }}</b>  </h3>
+              {% endif %}
+              <br>
+              <br><br>
+        
+      </div>
+            
+    </div>
+</div>
+</section>
+
+
+<!-- FOOTER -->
+<footer data-stellar-background-ratio="5">
+<div class="container">
+    <div class="row">
+
+         
+         
+         <div class="col-md-12 col-sm-12 border-top">
+              <div class="col-md-4 col-sm-6">
+                   <div class="copyright-text"> 
+                        <p>Copyright &copy; 2025 
+                        
+                        | Design: <a rel="nofollow" href="https://www.facebook.com/tooplate" target="_parent">Tooplate</a></p>
+                   </div>
+              </div>
+              <div class="col-md-2 col-sm-2 text-align-center">
+                   <div class="angle-up-btn"> 
+                       <a href="#top" class="smoothScroll wow fadeInUp" data-wow-delay="1.2s"><i class="fa fa-angle-up"></i></a>
+                   </div>
+              </div>   
+         </div>
+         
+    </div>
+</div>
+</footer>
+
+<!-- SCRIPTS -->
+<script src="static/js/jquery.js"></script>
+<script src="static/js/bootstrap.min.js"></script>
+<script src="static/js/jquery.sticky.js"></script>
+<script src="static/js/jquery.stellar.min.js"></script>
+<script src="static/js/wow.min.js"></script>
+<script src="static/js/smoothscroll.js"></script>
+<script src="static/js/owl.carousel.min.js"></script>
+<script src="static/js/custom.js"></script>
+
+</body>
+</html>
